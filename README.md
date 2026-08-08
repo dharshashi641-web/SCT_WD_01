@@ -1,82 +1,95 @@
-# SCT_WD_01
-# SkillCraft Technology - Web Development Internship Task
+# 🚀 SkillCraft Technology - Responsive Landing Page
 
-SkillCraft Technology is a modern responsive landing page developed as part of the SkillCraft Web Development Internship Program.
+A modern, responsive landing page developed using **HTML5, CSS3, and Vanilla JavaScript** as part of my **Web Development Internship at SkillCraft Technology**.
 
-This project focuses on creating a professional company website with a modern UI design, responsive layouts, smooth navigation, interactive elements, and engaging user experience.
+The project focuses on creating a professional website with a responsive layout and an interactive navigation menu that changes its appearance when the user scrolls or interacts with navigation items.
 
-## 🚀 Features
+---
 
-- Fully Responsive Design for Desktop, Tablet, and Mobile
-- Modern Fixed Navigation Bar with Mobile Menu
-- Hero Section with Background Image and Call-to-Action Buttons
-- Animated Statistics Counter
-- About Section with Company Information
-- Services Section showcasing Digital Solutions
-- Technology Stack Display
-- Projects Showcase Section
-- Why Choose Us Section
-- Internship Program Section
-- Testimonials Section
-- Contact Form UI
-- Smooth Scrolling Navigation
-- Scroll Reveal Animations
-- Interactive Button Effects
+## 🌐 Live Demo
 
-## 🛠 Technologies Used
+🔗 **Live Demo:https://github.com/dharshashi641-web/SCT_WD_01
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Fonts (Inter)
-- Responsive Web Design
-- CSS Animations
-- DOM Manipulation
+---
 
+## 📌 Project Overview
+
+This project was created as **Task 1** of my SkillCraft Technology Web Development Internship.
+
+The objective was to build a responsive landing page with an interactive navigation menu that remains visible while navigating through the website.
+
+The website combines a modern visual design with responsive layouts and interactive JavaScript functionality.
+
+---
+
+## ✨ Features
+
+### 🧭 Interactive Navigation
+
+- Fixed navigation bar
+- Navigation remains visible while scrolling
+- Navigation styling changes when scrolling
+- Hover effects on navigation links
+- Smooth navigation between sections
+- Responsive mobile navigation
+
+### 📱 Responsive Design
+
+The website adapts to different screen sizes:
+
+- 💻 Desktop
+- 💻 Laptop
+- 📱 Mobile
+- 📱 Tablet
+
+The layout automatically adjusts to provide a consistent user experience across devices.
+
+### 🎨 Modern UI Design
+
+The interface includes:
+
+- Modern typography
+- Professional color scheme
+- Responsive sections
+- Attractive hero section
+- Interactive buttons
+- Service cards
+- Internship/project sections
+- Smooth transitions
+- Clean spacing and alignment
+
+### ⚡ JavaScript Interactions
+
+JavaScript is used to implement:
+
+- Scroll-based navigation styling
+- Navigation interactions
+- Mobile menu behavior
+- Button interactions
+- Smooth scrolling
+- Dynamic UI changes
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactions and dynamic behavior |
+| Google Fonts | Typography |
+
+No frontend frameworks were used.
+
+---
 
 ## 📂 Project Structure
 
-SkillCraft-Technology/
+```text
+SCT_WD_1/
 │
-├── index.html # Main website structure
-├── style.css # Website styling and responsive design
-├── script.js # Animations and interactions
-│
-├── images/
-│ ├── logo.png
-│ ├── developer.png
-│ ├── hero-background.jpg
-│ ├── about.jpg
-│ ├── project1.jpg
-│ ├── project2.jpg
-│ ├── project3.jpg
-│ ├── testimonial1.jpg
-│ ├── testimonial2.jpg
-│ ├── testimonial3.jpg
-│ └── internship-bg.jpg
-│
-└── README.md # Project documentation
-
-
-## 🔧 Setup & Run
-
-Clone the repository:
-
-```bash
-git clone https://github.com/dharshashi641-web/SCT_WD_Task01.git
-
-
-✨ Author
-
-Shashidhar
-
-Web Development Intern - SkillCraft Technology
-
-GitHub:
-https://github.com/dharshashi641-web
-
-LinkedIn:
-https://www.linkedin.com/in/kavuru-shashidhar-820439337/
-
-📜 License
-This project is open-source and free to use.
+├── index.html
+├── style.css
+├── script.js
+└── README.md
